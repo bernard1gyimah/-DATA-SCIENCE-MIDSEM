@@ -1,4 +1,4 @@
-# Titanic Data Science Project — BCS 404 (Variant 1)
+# Titanic Data Science Project — BCS 404 
 
 **Institution:** Accra Technical University — Department of Computer Science
 **Course:** BCS 404: Introduction to Data Science with Python
