@@ -74,4 +74,4 @@ Titanic dataset, Kaggle: https://www.kaggle.com/competitions/titanic/data
 
 ## Author
 
-[Your Full Name] — [Your Index Number]
+Bernard Nana Yaw Gyimah — 01255432B
